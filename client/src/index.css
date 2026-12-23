@@ -1,0 +1,66 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    /* Brand colours */
+    --color-primary: #875477;
+    --color-primary-dark: #69405F;
+    --color-accent: #C69DBB;
+
+    /* Backgrounds */
+    --color-background: #F8F5F7;
+    --color-surface: #FFFFFF;
+    --color-secondary: #EADCE8;
+
+    /* Text */
+    --color-text: #392C3B;
+    --color-muted: #887B88;
+
+    /* Borders and states */
+    --color-border: #E9E0E8;
+    --color-success: #397B61;
+    --color-danger: #C45B68;
+
+    /* UI styling */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+
+    --shadow-card: 0 4px 20px rgba(57, 44, 59, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    min-width: 320px;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Manrope', sans-serif;
+}
